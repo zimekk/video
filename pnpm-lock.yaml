@@ -106,8 +106,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.1(redux@5.0.1)
       animejs:
-        specifier: ^4.0.0
-        version: 4.5.0
+        specifier: ^5.0.0
+        version: 5.0.0
       b-spline:
         specifier: ^2.0.2
         version: 2.0.2
@@ -1808,8 +1808,8 @@ packages:
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
 
-  animejs@4.5.0:
-    resolution: {integrity: sha512-NQimYX+lz8WaXonGS9zVVoviCIAjONeJayxacUditaivYLqyXgGjFKjuyl0aUUhFKm5MriX9ty1TGovNzoJQWA==}
+  animejs@5.0.0:
+    resolution: {integrity: sha512-2TpH4YlpqUT9PKELB54R323vwtPrh0FXQywZEMy4vbCPnMGVrqbaoA26elR1YKRUDWnMktzmMOtp4pPDIo7AsA==}
     peerDependencies:
       '@types/three': '>=0.150.0'
       three: '>=0.150.0'
@@ -6310,7 +6310,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  animejs@4.5.0: {}
+  animejs@5.0.0: {}
 
   anser@2.3.3: {}
 
