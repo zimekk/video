@@ -43,7 +43,7 @@ importers:
         version: 3.10.2
       type-coverage:
         specifier: ^2.25.0
-        version: 2.31.2(typescript@6.0.3)
+        version: 2.31.3(typescript@6.0.3)
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -1922,10 +1922,6 @@ packages:
 
   brace-expansion@5.0.8:
     resolution: {integrity: sha512-JZyDyq3D4AUifKTPOB7DELf6XsB3WdPuNxCtob1vFXPsSXhdAiHBWJ/tJ8HAc9aH84BK+5JFZLNkJKx3G9kzQg==}
-    engines: {node: 20 || >=22}
-
-  brace-expansion@5.0.9:
-    resolution: {integrity: sha512-ScQ4IuvIEF1TMlP7Zt+vjJ//9zlPb2SDcxWxM3bk8s6t6GGdJ7KO1dCcTidOPJKePW30LE/2cT7wCyPho9/Wxg==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -4179,13 +4175,13 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
-  type-coverage-core@2.31.2:
-    resolution: {integrity: sha512-g6Pw+96CkXiW1H3iffNLDvCQxQEGpOqLJPEETHRPW3Gf377C10S2gxkS0U39xYosGoxcUOTGS1M5UfRbaPEvhg==}
+  type-coverage-core@2.31.3:
+    resolution: {integrity: sha512-zVtJx5WOq6UYtUdwyWkks45aD9iH6EoNqH+gL+FV7Y1Z8ekFq4eHVKXvS9y10yJR4254nHlCHNvesGFdhFPbQQ==}
     peerDependencies:
       typescript: 2 || 3 || 4 || 5 || 6 || 7
 
-  type-coverage@2.31.2:
-    resolution: {integrity: sha512-eroIGjjfPJacik99YiFL/yXYRfiLKpymY7Pjrdm1cVA1H11XUPeDDfaf2GZgU4uS/o3RVSaA+xAwLDFqocsdQw==}
+  type-coverage@2.31.3:
+    resolution: {integrity: sha512-IGVv5XuPAEhiXfQStANlohoEectY9+elyKiHKPoPDtMvYt7QEkk0UOUMVNtbG1AiNImvdMZ2kJILx3AVsaIOyQ==}
     hasBin: true
 
   type-fest@2.19.0:
@@ -6358,10 +6354,6 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
-  brace-expansion@5.0.9:
-    dependencies:
-      balanced-match: 4.0.4
-
   braces@3.0.3:
     dependencies:
       fill-range: 7.1.1
@@ -7850,7 +7842,7 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.0.9
+      brace-expansion: 5.0.13
 
   minimatch@11.0.8:
     dependencies:
@@ -8960,7 +8952,7 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  type-coverage-core@2.31.2(typescript@6.0.3):
+  type-coverage-core@2.31.3(typescript@6.0.3):
     dependencies:
       minimatch: 10.2.6
       normalize-path: 3.0.0
@@ -8968,11 +8960,11 @@ snapshots:
       tsutils: 3.21.0(typescript@6.0.3)
       typescript: 6.0.3
 
-  type-coverage@2.31.2(typescript@6.0.3):
+  type-coverage@2.31.3(typescript@6.0.3):
     dependencies:
       chalk: 4.1.2
       minimist: 1.2.8
-      type-coverage-core: 2.31.2(typescript@6.0.3)
+      type-coverage-core: 2.31.3(typescript@6.0.3)
     transitivePeerDependencies:
       - typescript
 
