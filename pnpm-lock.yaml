@@ -83,10 +83,10 @@ importers:
         version: 6.0.3
       webpack:
         specifier: ^5.76.2
-        version: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+        version: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
       webpack-dev-middleware:
         specifier: ^8.0.0
-        version: 8.9.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 8.9.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       webpack-hot-middleware:
         specifier: ^2.25.3
         version: 2.26.1
@@ -222,7 +222,7 @@ importers:
         version: 8.1.8(@babel/core@8.1.8)
       '@pmmmwh/react-refresh-webpack-plugin':
         specifier: ^0.6.0
-        version: 0.6.3(@types/webpack@5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0))(react-refresh@0.19.0)(supports-color@8.1.1)(type-fest@2.19.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack-hot-middleware@2.26.1)(webpack@5.113.0)
+        version: 0.6.3(@types/webpack@5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1))(react-refresh@0.19.0)(supports-color@8.1.1)(type-fest@2.19.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack-hot-middleware@2.26.1)(webpack@5.114.1)
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.12
@@ -240,28 +240,28 @@ importers:
         version: 2.6.5
       '@types/webpack':
         specifier: ^5.28.0
-        version: 5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       '@types/youtube-player':
         specifier: ^5.5.7
         version: 5.5.11
       babel-loader:
         specifier: ^10.0.0
-        version: 10.1.1(@babel/core@8.1.8)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 10.1.1(@babel/core@8.1.8)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       copy-webpack-plugin:
         specifier: ^14.0.0
-        version: 14.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 14.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       css-loader:
         specifier: ^7.0.0
-        version: 7.1.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 7.1.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       dotenv:
         specifier: ^18.0.0
         version: 18.0.10
       file-loader:
         specifier: ^6.2.0
-        version: 6.2.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 6.2.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       html-webpack-plugin:
         specifier: ^5.5.0
-        version: 5.6.8(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 5.6.8(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       react-refresh:
         specifier: ^0.19.0
         version: 0.19.0
@@ -273,7 +273,7 @@ importers:
         version: 2.1.0
       sass-loader:
         specifier: ^17.0.0
-        version: 17.1.1(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 17.1.1(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       serve:
         specifier: ^14.2.0
         version: 14.2.8(supports-color@8.1.1)
@@ -282,19 +282,19 @@ importers:
         version: 3.0.0
       style-loader:
         specifier: ^4.0.0
-        version: 4.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 4.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@26.6.12)(typescript@6.0.3)
       webpack:
         specifier: ^5.76.2
-        version: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+        version: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
       webpack-cli:
         specifier: ^7.0.0
-        version: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       webpack-dev-server:
         specifier: ^6.0.0
-        version: 6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.113.0)
+        version: 6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.114.1)
 
 packages:
 
@@ -2325,8 +2325,8 @@ packages:
     resolution: {integrity: sha512-Q0n9HRi4m6JuGIV1eFlmvJB7ZEVxu93IrMyiMsGC0lrMJMWzRgx6WGquyfQgZVb31vhGgXnfmPNNXmxnOkRBrg==}
     engines: {node: '>= 0.8'}
 
-  enhanced-resolve@5.27.0:
-    resolution: {integrity: sha512-Do6BB2xzlcc/odFg+XEYyneAx4T/WfywO71yw9ePS2tVfRsf7JVR4mUeELadIeHzixkzbG5DpluiEFPi2WGfYQ==}
+  enhanced-resolve@5.27.3:
+    resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
     engines: {node: '>=10.13.0'}
 
   entities@2.2.0:
@@ -2652,9 +2652,6 @@ packages:
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
-
-  graceful-fs@4.2.11:
-    resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
@@ -3167,8 +3164,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.14.1:
-    resolution: {integrity: sha512-qsfTb5Ao4nre9krFweqj8k5bVU7KxgsP4WkLO/ITTuiJkbitCzYBY+Aum5KTKRhY0wDr8VJ1RILsTCSUtPd1kQ==}
+  minimizer-webpack-plugin@5.16.2:
+    resolution: {integrity: sha512-qmfj7mgZ5d70MBx5pzX9kFuOo2CKJl5Vsg+deZsVWtnAhNcxCEjhfVIDJlyNotDOcxFVdgaHjhAvjDG1/TuHSQ==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -3763,16 +3760,6 @@ packages:
     resolution: {integrity: sha512-eflK8wEtyOE6+hsaRVPxvUKYCpRgzLqDTb8krvAsRIwOGlHoSgYLgBXoubGgLd2fT41/OUYdb48v4k4WWHQurA==}
     engines: {node: '>= 10.13.0'}
 
-  schema-utils@4.8.5:
-    resolution: {integrity: sha512-K1RRP7aTUAY2lGXNzPwjMK6AMMzbETdpF3pTPMEnH/RrpmPx6K1X47/gSebrV+1I9pRcgpwZwqpYBlyZAsliiw==}
-    engines: {node: '>= 10.13.0'}
-    hasBin: true
-    peerDependencies:
-      webpack: ^5.0.0
-    peerDependenciesMeta:
-      webpack:
-        optional: true
-
   schema-utils@4.8.7:
     resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
     engines: {node: '>= 10.13.0'}
@@ -4018,8 +4005,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tapable@2.3.4:
-    resolution: {integrity: sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==}
+  tapable@2.3.6:
+    resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
   terser@5.51.2:
@@ -4227,10 +4214,6 @@ packages:
   videocontext@0.54.0:
     resolution: {integrity: sha512-DVZfW9o0X2gN9MZAthRN9rEdamtll0vNvC3hoSEaHqutXJtHxGIJEbqre5GAlBqeoSEjgmJCG+rSXbLIEhAzuA==}
 
-  watchpack@2.6.4:
-    resolution: {integrity: sha512-5H3Tce2GfzWbcr9VnSqyak2whFaONw4BdmI5BDnMXold4qSlCFd64XaMQESRh2vkDKmdUkv6rUo17UvZ9f9nXw==}
-    engines: {node: '>=10.13.0'}
-
   watchpack@2.8.0:
     resolution: {integrity: sha512-4FxpPce9Z1mlqDKSKJDmsFrnlkQnWW41Ne3AnLGV1jQFNgzp4YJOw78Em68PiuWVPIzyc/4NwjU556BImZCT3w==}
     engines: {node: '>=10.13.0'}
@@ -4311,12 +4294,12 @@ packages:
     resolution: {integrity: sha512-hXXvrjtx2PLYx4qruKl+kyRSLc52V+cCvMxRjmKwoA+CBbbF5GfIBtR6kCvl0fYGqTUPKB+1ktVmTHqMOzgCBg==}
     engines: {node: '>=18.0.0'}
 
-  webpack-sources@3.7.1:
-    resolution: {integrity: sha512-mcxs7A2LsEdwsNqQburqS4QHPR2Ca3NGplUakn6J5GPQvnVZ4oD4IM4FJcT3f8AVN2e2EsjuIVxKj4rorHvyuQ==}
+  webpack-sources@3.8.0:
+    resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.113.0:
-    resolution: {integrity: sha512-q54iF0LNaAAdLEt3al9qMXC2zARvcx7LVKjHp+ExjCRkGx0M8TmawGHAXykXwofWzxhNzPTAh3kLVXvNg0El4A==}
+  webpack@5.114.1:
+    resolution: {integrity: sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -5557,7 +5540,7 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@pmmmwh/react-refresh-webpack-plugin@0.6.3(@types/webpack@5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0))(react-refresh@0.19.0)(supports-color@8.1.1)(type-fest@2.19.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack-hot-middleware@2.26.1)(webpack@5.113.0)':
+  '@pmmmwh/react-refresh-webpack-plugin@0.6.3(@types/webpack@5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1))(react-refresh@0.19.0)(supports-color@8.1.1)(type-fest@2.19.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack-hot-middleware@2.26.1)(webpack@5.114.1)':
     dependencies:
       anser: 2.3.3
       core-js-pure: 3.47.0
@@ -5566,11 +5549,11 @@ snapshots:
       react-refresh: 0.19.0
       schema-utils: 4.3.3
       source-map: 0.7.6
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     optionalDependencies:
-      '@types/webpack': 5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      '@types/webpack': 5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       type-fest: 2.19.0
-      webpack-dev-server: 6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.113.0)
+      webpack-dev-server: 6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.114.1)
       webpack-hot-middleware: 2.26.1
     transitivePeerDependencies:
       - supports-color
@@ -5743,11 +5726,11 @@ snapshots:
 
   '@types/use-sync-external-store@0.0.6': {}
 
-  '@types/webpack@5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)':
+  '@types/webpack@5.28.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)':
     dependencies:
       '@types/node': 26.6.12
       tapable: 2.3.2
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -6127,12 +6110,12 @@ snapshots:
 
   b-spline@2.0.2: {}
 
-  babel-loader@10.1.1(@babel/core@8.1.8)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  babel-loader@10.1.1(@babel/core@8.1.8)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       '@babel/core': 8.1.8
       find-up: 5.0.0
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -6427,14 +6410,14 @@ snapshots:
 
   cookie@0.7.2: {}
 
-  copy-webpack-plugin@14.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  copy-webpack-plugin@14.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       glob-parent: 6.0.2
       normalize-path: 3.0.0
       schema-utils: 4.3.3
       serialize-javascript: 7.0.3
       tinyglobby: 0.2.16
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -6468,7 +6451,7 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  css-loader@7.1.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  css-loader@7.1.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.6)
       postcss: 8.5.6
@@ -6479,7 +6462,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -6693,10 +6676,10 @@ snapshots:
 
   encodeurl@2.0.0: {}
 
-  enhanced-resolve@5.27.0:
+  enhanced-resolve@5.27.3:
     dependencies:
-      graceful-fs: 4.2.11
-      tapable: 2.3.4
+      graceful-fs: 4.2.12
+      tapable: 2.3.6
 
   entities@2.2.0: {}
 
@@ -7005,11 +6988,11 @@ snapshots:
     dependencies:
       flat-cache: 6.1.23
 
-  file-loader@6.2.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  file-loader@6.2.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       loader-utils: 2.0.4
       schema-utils: 3.3.0
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -7200,8 +7183,6 @@ snapshots:
 
   gopd@1.2.0: {}
 
-  graceful-fs@4.2.11: {}
-
   graceful-fs@4.2.12: {}
 
   has-bigints@1.1.0: {}
@@ -7258,7 +7239,7 @@ snapshots:
       relateurl: 0.2.7
       terser: 5.51.2
 
-  html-webpack-plugin@5.6.8(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  html-webpack-plugin@5.6.8(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       '@types/html-minifier-terser': 6.1.0
       html-minifier-terser: 6.1.0
@@ -7266,7 +7247,7 @@ snapshots:
       pretty-error: 4.0.0
       tapable: 2.3.3
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -7706,12 +7687,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.14.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.16.2(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.5(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       terser: 5.51.2
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     optionalDependencies:
       clean-css: 5.3.3
       html-minifier-terser: 6.1.0
@@ -7721,12 +7702,12 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  minimizer-webpack-plugin@5.14.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.16.2(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      schema-utils: 4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       terser: 5.51.2
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     optionalDependencies:
       clean-css: 5.3.3
       html-minifier-terser: 6.1.0
@@ -8267,10 +8248,10 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@17.1.1(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  sass-loader@17.1.1(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     optionalDependencies:
       sass: 2.1.0
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -8301,53 +8282,27 @@ snapshots:
       ajv-formats: 2.1.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.5(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  schema-utils@4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  schema-utils@4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
-    transitivePeerDependencies:
-      - supports-color
-      - webpack-cli
-      - webpack-dev-server
-
-  schema-utils@4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
-    dependencies:
-      '@types/json-schema': 7.0.15
-      ajv: 8.20.0
-      ajv-formats: 3.0.1
-      ajv-keywords: 5.1.0(ajv@8.20.0)
-    optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
-    transitivePeerDependencies:
-      - supports-color
-      - webpack-cli
-      - webpack-dev-server
-
-  schema-utils@4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
-    dependencies:
-      '@types/json-schema': 7.0.15
-      ajv: 8.20.0
-      ajv-formats: 3.0.1
-      ajv-keywords: 5.1.0(ajv@8.20.0)
-    optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -8676,9 +8631,9 @@ snapshots:
 
   strip-json-comments@2.0.1: {}
 
-  style-loader@4.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  style-loader@4.0.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
@@ -8707,7 +8662,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tapable@2.3.4: {}
+  tapable@2.3.6: {}
 
   terser@5.51.2:
     dependencies:
@@ -8915,10 +8870,6 @@ snapshots:
     dependencies:
       regenerator-runtime: 0.11.1
 
-  watchpack@2.6.4:
-    dependencies:
-      graceful-fs: 4.2.11
-
   watchpack@2.8.0:
     dependencies:
       graceful-fs: 4.2.12
@@ -8952,46 +8903,46 @@ snapshots:
 
   webgltexture-loader@2.1.2: {}
 
-  webpack-cli@7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@5.5.0)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@5.5.0)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.1
       json5: 2.2.3
-      webpack-dev-server: 6.4.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack@5.113.0)
+      webpack-dev-server: 6.4.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack@5.114.1)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  webpack-cli@7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.1
       json5: 2.2.3
-      webpack-dev-server: 6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.113.0)
+      webpack-dev-server: 6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.114.1)
     transitivePeerDependencies:
       - supports-color
 
-  webpack-dev-middleware@8.9.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  webpack-dev-middleware@8.9.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       memfs: 4.69.1
       mime-db: 1.54.0
-      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
       ws: 8.23.2
     transitivePeerDependencies:
       - bufferutil
@@ -9000,13 +8951,13 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  webpack-dev-middleware@8.9.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0):
+  webpack-dev-middleware@8.9.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1):
     dependencies:
       memfs: 4.69.1
       mime-db: 1.54.0
-      schema-utils: 4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      schema-utils: 4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
       ws: 8.23.2
     transitivePeerDependencies:
       - bufferutil
@@ -9015,7 +8966,7 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  webpack-dev-server@6.4.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack@5.113.0):
+  webpack-dev-server@6.4.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack@5.114.1):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -9032,21 +8983,21 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       serve-index: 1.9.2(supports-color@5.5.0)
       watchpack: 2.8.0
-      webpack-dev-middleware: 8.9.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      webpack-dev-middleware: 8.9.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       ws: 8.23.2
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
-      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@5.5.0)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@5.5.0)(webpack-dev-server@6.4.1)(webpack@5.114.1)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
     optional: true
 
-  webpack-dev-server@6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.113.0):
+  webpack-dev-server@6.4.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.114.1):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -9063,14 +9014,14 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      schema-utils: 4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       serve-index: 1.9.2(supports-color@8.1.1)
       watchpack: 2.8.0
-      webpack-dev-middleware: 8.9.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      webpack-dev-middleware: 8.9.1(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
       ws: 8.23.2
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
-      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      webpack: 5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.114.1)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -9088,9 +9039,9 @@ snapshots:
       flat: 5.0.2
       wildcard: 2.0.1
 
-  webpack-sources@3.7.1: {}
+  webpack-sources@3.8.0: {}
 
-  webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1):
+  webpack@5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -9099,17 +9050,17 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       browserslist: 4.28.7
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.0
+      enhanced-resolve: 5.27.3
       events: 3.3.0
-      graceful-fs: 4.2.11
+      graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
-      schema-utils: 4.8.5(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
-      tapable: 2.3.4
-      watchpack: 2.6.4
-      webpack-sources: 3.7.1
+      minimizer-webpack-plugin: 5.16.2(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
+      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
+      tapable: 2.3.6
+      watchpack: 2.8.0
+      webpack-sources: 3.8.0
     optionalDependencies:
-      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@5.5.0)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@5.5.0)(webpack-dev-server@6.4.1)(webpack@5.114.1)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -9130,7 +9081,7 @@ snapshots:
       - uglify-js
       - webpack-dev-server
 
-  webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1):
+  webpack@5.114.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -9139,17 +9090,17 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       browserslist: 4.28.7
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.0
+      enhanced-resolve: 5.27.3
       events: 3.3.0
-      graceful-fs: 4.2.11
+      graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.1(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
-      schema-utils: 4.8.5(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.113.0)
-      tapable: 2.3.4
-      watchpack: 2.6.4
-      webpack-sources: 3.7.1
+      minimizer-webpack-plugin: 5.16.2(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
+      schema-utils: 4.8.7(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.1)
+      tapable: 2.3.6
+      watchpack: 2.8.0
+      webpack-sources: 3.8.0
     optionalDependencies:
-      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(supports-color@8.1.1)(webpack-dev-server@6.4.1)(webpack@5.114.1)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
