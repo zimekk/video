@@ -94,8 +94,8 @@ importers:
   packages/web:
     dependencies:
       '@ffmpeg/core':
-        specifier: ^0.12.0
-        version: 0.12.10
+        specifier: ^0.13.0
+        version: 0.13.0
       '@ffmpeg/ffmpeg':
         specifier: ^0.12.0
         version: 0.12.15
@@ -1025,9 +1025,9 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@ffmpeg/core@0.12.10':
-    resolution: {integrity: sha512-dzNplnn2Nxle2c2i2rrDhqcB19q9cglCkWnoMTDN9Q9l3PvdjZWd1HfSPjCNWc/p8Q3CT+Es9fWOR0UhAeYQZA==}
-    engines: {node: '>=16.x'}
+  '@ffmpeg/core@0.13.0':
+    resolution: {integrity: sha512-X1UxYeEXkfL26KLzw6sRw/fOq42rtNDHGyue1sX8gOTGVe5QHTaEgvD7Tu/fgQdoCqONrVHLaV2DZeK8xGJdPQ==}
+    engines: {node: '>=22'}
 
   '@ffmpeg/ffmpeg@0.12.15':
     resolution: {integrity: sha512-1C8Obr4GsN3xw+/1Ww6PFM84wSQAGsdoTuTWPOj2OizsRDLT4CXTaVjPhkw6ARyDus1B9X/L2LiXHqYYsGnRFw==}
@@ -5277,7 +5277,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@ffmpeg/core@0.12.10': {}
+  '@ffmpeg/core@0.13.0': {}
 
   '@ffmpeg/ffmpeg@0.12.15':
     dependencies:
