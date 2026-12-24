@@ -143,7 +143,7 @@ importers:
         version: 2.1.0
       gl-transitions:
         specifier: ^3.0.0
-        version: 3.7.0
+        version: 3.9.0
       history:
         specifier: ^5.3.0
         version: 5.3.0
@@ -2617,8 +2617,8 @@ packages:
     resolution: {integrity: sha512-+zFo1FmbAaeUw/hgjvv5Km2awBCMBj89EL1IaDpwVjuHT8HpQZ69DbDFw4QSC5Lq90IBSEbOMNfmcgirp/rsnQ==}
     engines: {node: '>=18'}
 
-  gl-transitions@3.7.0:
-    resolution: {integrity: sha512-pe8ub7Kri1POtlqSLUzpyvhCh7MzQHPYsKx2RSsp9DPCcqECEUxZX/NRUEilHMHPPihELwTlGkhZT//5qO9aQw==}
+  gl-transitions@3.9.0:
+    resolution: {integrity: sha512-VN9WnbWJRlaZ/3QSWEH1GAxBrR3PyQV/mAyBIqXvHnWzhTvY910Bw5taYVxtcO7tC0zY7LZWetxkwIgIVVxu1w==}
 
   gl-vec2@1.3.0:
     resolution: {integrity: sha512-YiqaAuNsheWmUV0Sa8k94kBB0D6RWjwZztyO+trEYS8KzJ6OQB/4686gdrf59wld4hHFIvaxynO3nRxpk1Ij/A==}
@@ -7161,7 +7161,7 @@ snapshots:
     dependencies:
       gl-shader: 4.3.1
 
-  gl-transitions@3.7.0: {}
+  gl-transitions@3.9.0: {}
 
   gl-vec2@1.3.0: {}
 
