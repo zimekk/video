@@ -11,7 +11,7 @@
   "dependencies": {
     "@ffmpeg/core": "^0.13.0",
     "@ffmpeg/ffmpeg": "^0.13.0",
-    "@ffmpeg/util": "^0.12.1",
+    "@ffmpeg/util": "^0.13.0",
     "@redux-devtools/extension": "^4.0.0",
     "animejs": "^5.0.0",
     "b-spline": "^2.0.2",
