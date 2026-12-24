@@ -152,7 +152,7 @@ importers:
         version: 3.3.2
       immutability-helper:
         specifier: ^3.1.1
-        version: 3.1.1
+        version: 3.1.2
       marked:
         specifier: ^18.0.0
         version: 18.4.4
@@ -2790,8 +2790,9 @@ packages:
   immediate@3.0.6:
     resolution: {integrity: sha512-XXOFtyqDjNDAQxVfYxuF7g9Il/IbWmmlQg2MYKOH8ExIT1qg6xc4zyS3HaEEATgs1btfzxq15ciUiY7gjSXRGQ==}
 
-  immutability-helper@3.1.1:
-    resolution: {integrity: sha512-Q0QaXjPjwIju/28TsugCHNEASwoCcJSyJV3uO1sOIQGI0jKgm9f41Lvz0DZj3n46cNCyAZTsEYoY4C2bVRUzyQ==}
+  immutability-helper@3.1.2:
+    resolution: {integrity: sha512-upTZ5ov6oSsghO6UUWMCSBwWwCQNduFa9/cob1OSpN8IyGNX386KZ28tO/NCRVJSbR6vXdKD+ryLJWxHtrKMPw==}
+    engines: {node: '>=8'}
 
   immutable@5.1.9:
     resolution: {integrity: sha512-m8nVez3rwrgmWxtLMt1ZYXB2Lv7OKYn/disyxAlSDYAlKSlFoPPfIAmAM/M5xqL4m4C/wAPw7S2/CNaUii1Hxg==}
@@ -7341,7 +7342,7 @@ snapshots:
 
   immediate@3.0.6: {}
 
-  immutability-helper@3.1.1: {}
+  immutability-helper@3.1.2: {}
 
   immutable@5.1.9: {}
 
