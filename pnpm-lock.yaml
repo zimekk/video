@@ -86,7 +86,7 @@ importers:
         version: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpack-dev-middleware:
         specifier: ^8.0.0
-        version: 8.9.1(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
+        version: 8.10.0(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       webpack-hot-middleware:
         specifier: ^2.25.3
         version: 2.26.1
@@ -3763,16 +3763,6 @@ packages:
     resolution: {integrity: sha512-eflK8wEtyOE6+hsaRVPxvUKYCpRgzLqDTb8krvAsRIwOGlHoSgYLgBXoubGgLd2fT41/OUYdb48v4k4WWHQurA==}
     engines: {node: '>= 10.13.0'}
 
-  schema-utils@4.8.7:
-    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
-    engines: {node: '>= 10.13.0'}
-    hasBin: true
-    peerDependencies:
-      webpack: ^5.0.0
-    peerDependenciesMeta:
-      webpack:
-        optional: true
-
   schema-utils@4.8.8:
     resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
     engines: {node: '>= 10.13.0'}
@@ -4275,15 +4265,6 @@ packages:
 
   webpack-dev-middleware@8.10.0:
     resolution: {integrity: sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==}
-    engines: {node: '>= 20.9.0'}
-    peerDependencies:
-      webpack: ^5.101.0
-    peerDependenciesMeta:
-      webpack:
-        optional: true
-
-  webpack-dev-middleware@8.9.1:
-    resolution: {integrity: sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -8297,19 +8278,6 @@ snapshots:
       ajv-formats: 2.1.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.7(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
-    dependencies:
-      '@types/json-schema': 7.0.15
-      ajv: 8.20.0
-      ajv-formats: 3.0.1
-      ajv-keywords: 5.1.0(ajv@8.20.0)
-    optionalDependencies:
-      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
-    transitivePeerDependencies:
-      - supports-color
-      - webpack-cli
-      - webpack-dev-server
-
   schema-utils@4.8.8(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
@@ -8974,7 +8942,6 @@ snapshots:
       - utf-8-validate
       - webpack-cli
       - webpack-dev-server
-    optional: true
 
   webpack-dev-middleware@8.10.0(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
@@ -8983,21 +8950,6 @@ snapshots:
       schema-utils: 4.8.8(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     optionalDependencies:
       webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
-      ws: 8.23.2
-    transitivePeerDependencies:
-      - bufferutil
-      - supports-color
-      - utf-8-validate
-      - webpack-cli
-      - webpack-dev-server
-
-  webpack-dev-middleware@8.9.1(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
-    dependencies:
-      memfs: 4.69.1
-      mime-db: 1.54.0
-      schema-utils: 4.8.7(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
-    optionalDependencies:
-      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       ws: 8.23.2
     transitivePeerDependencies:
       - bufferutil
